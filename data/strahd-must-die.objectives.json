@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-05T04:20:39Z",
+    "version": "2026-12-05T04:22:42Z",
     "systemStatus": {
         "threadLock": "STABLE"
     },
@@ -66,11 +66,11 @@
         },
         {
             "createdAt": "2026-11-16T20:22:00Z",
-            "updatedAt": "2026-11-20T04:20:04Z",
+            "updatedAt": "2026-12-05T04:22:41Z",
             "icon": "icons/hells-bells.png",
             "failedIcon": "icons/hells-bells-failed.gif",
             "failed": false,
-            "completed": false,
+            "completed": true,
             "staged": false,
             "id": "hell-s-bells",
             "integrity": 75,
@@ -78,8 +78,8 @@
                 {
                     "id": "305748cc-9305-4916-9e2e-a8a8459dfed7",
                     "createdAt": "2026-11-16T22:07:35Z",
-                    "updatedAt": "2026-11-17T00:57:30Z",
-                    "complete": false,
+                    "updatedAt": "2026-12-05T04:22:39Z",
+                    "complete": true,
                     "staged": false,
                     "text": "Recover the cursed bell"
                 }
