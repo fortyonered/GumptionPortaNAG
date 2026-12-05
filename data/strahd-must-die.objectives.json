@@ -1,5 +1,5 @@
 {
-    "version": "2026-11-21T02:12:44Z",
+    "version": "2026-12-05T04:20:39Z",
     "systemStatus": {
         "threadLock": "STABLE"
     },
@@ -271,6 +271,15 @@
                             "complete": false,
                             "staged": false,
                             "text": "One (1) Teddy Klarghmore corpse"
+                        },
+                        {
+                            "id": "d52de257-4011-4ee0-95f8-605290d71cf3",
+                            "createdAt": "2026-12-05T04:20:09Z",
+                            "updatedAt": "2026-12-05T04:20:37Z",
+                            "complete": false,
+                            "failed": false,
+                            "staged": false,
+                            "text": "Four (4) liters of high-proof alcohol"
                         }
                     ]
                 }
